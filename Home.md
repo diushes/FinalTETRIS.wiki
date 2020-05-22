@@ -13,11 +13,14 @@ Welcome to the FinalTETRIS wiki!
 
 
 ![Project Structure](https://github.com/diushes/FinalTETRIS/blob/master/Screens/%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0.png)
-
+## Controller class
 ![Controller Class](https://github.com/diushes/FinalTETRIS/blob/master/Screens/Controller%20Class.png)
-![Form class code](file:///C:/Users/xaros/Pictures/Screenshots/Form%20class.png)
-![Tetris class code](file:///C:/Users/xaros/Pictures/Screenshots/Tetris%20class.png)
+## Form class
+![Form class](https://github.com/diushes/FinalTETRIS/blob/master/Screens/Form%20class.png)
+## Tetris class
+![Tetris class](https://github.com/diushes/FinalTETRIS/blob/master/Screens/Tetris%20class.png)
 
 # Game View
-![Game View](file:///C:/Users/xaros/Pictures/Screenshots/%D0%90%D0%BD%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D0%B8%D1%8F%202020-05-22%20142734.png)
+## Game View
+![Game View](https://github.com/diushes/FinalTETRIS/blob/master/Screens/game%20view.png)
 
