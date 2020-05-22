@@ -23,5 +23,5 @@ Welcome to the FinalTETRIS wiki!
 # Game View
 ## Game View
 ![Game View](https://github.com/diushes/FinalTETRIS/blob/master/Screens/game%20view.png)
-![](rmfood.docs.apiary.io/#reference/0/users/add-new-user)
+![Game View](rmfood.docs.apiary.io/#reference/0/users/add-new-user)
 
