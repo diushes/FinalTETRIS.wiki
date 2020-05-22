@@ -14,7 +14,7 @@ Welcome to the FinalTETRIS wiki!
 
 ![Project Structure](file:///C:/Users/xaros/Pictures/Screenshots/%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0.png)
 
-![Controller class code](Screens/Controller Class.png)
+![Controller class](Screens/Controller Class.png)
 ![Form class code](file:///C:/Users/xaros/Pictures/Screenshots/Form%20class.png)
 ![Tetris class code](file:///C:/Users/xaros/Pictures/Screenshots/Tetris%20class.png)
 
