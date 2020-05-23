@@ -2,7 +2,7 @@ Welcome to the FinalTETRIS wiki!
 
 
 # Description
-### A simple game called Tetris. The essence of the game is to stack colored blocks on top of each other. Control in the game is carried out using four keys: right, left, down, up. The game continues until the free space for laying blocks ends. Throughout the game, points are scored, the number of which depends on how many blocks a player can fit.
+### A simple game called Tetris. The essence of the game is to stack colored blocks on top of each other. Control in the game is carried out using four keys: right, left, down, up. The game continues until the free space for laying blocks ends. Throughout the game, points are scored, the number of which depends on how many blocks a player can fit. All the scores are recorded and written in "scores.txt" file. User's score is displayed after game is over in a second window.
 
 # Tools 
 ### IntelliJ IDE
