@@ -24,4 +24,5 @@ Welcome to the FinalTETRIS wiki!
 ## Game View
 ![Game View](https://github.com/diushes/FinalTETRIS/blob/master/Screens/game%20view.png)
 ![Game View](https://github.com/diushes/FinalTETRIS/blob/master/Screens/Game%20Over%20View.png)
+![End Game Window](https://github.com/diushes/FinalTETRIS/blob/master/Screens/Game%20End%20Window.png)
 
